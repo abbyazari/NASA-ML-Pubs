@@ -29,6 +29,6 @@ doi = {10.3847/25c2cfeb.aa328727}
 }
 ```
 
-#### Current Figure (version 2025)
+#### Current Figure (version 2026)
 
-<img width="1500" alt="img1" src="./Figures/NASADivision_Share_ML_End2025Results.png">
+<img width="1500" alt="img1" src="./Figures/NASADivision_Share_ML_End2026Results.png">

@@ -5,14 +5,14 @@
 
 This is a collection of code that creates a preliminary analysis of the prevalence of machine learning in NASA science related literature. The original data source can be found at the Scopus literature [database](https://www.scopus.com/home.uri).
 
-The figure here was first computed for [Azari et al., 2021](https://baas.aas.org/pub/2021n4i128/release/1?readingCollection=7272e5bb) and has since been updated. As based on this figure, it is estimated that currently (in 2025) planetary science has seen roughly half (60%) as many applications of machine learning methods as in Earth science (14% vs 22% of publications).
+The figure here was first computed for [Azari et al., 2021](https://baas.aas.org/pub/2021n4i128/release/1?readingCollection=7272e5bb) and has since been updated. As based on this figure, it is estimated that currently (in 2026) planetary science has seen two thirds (65%) as many applications of machine learning methods as in Earth science (17% vs 26% of publications).
 
 The search terms regarding fields were updated in 2024 and onwards to include:
 - artificial intelligence as a search term in addition to machine learning; the exact search terms can be found in the data files
 - an approximate estimate of uncertainties (via Poisson counting statistics)
 - expanded field definitions in recognition that scientists do not identify in papers as "planetary science" but are more likely to use "planetary geology" etc  
 
-If you use this figure please reference the published paper and specify the version of the repository used for generating the figure (Azari et al., 2021, v2025). Sample Bibtex of the paper is given below.
+If you use this figure please reference the published paper and specify the version of the repository used for generating the figure (Azari et al., 2021, v2026). Sample Bibtex of the paper is given below.
 
 ```
 @article{Azari2021,
